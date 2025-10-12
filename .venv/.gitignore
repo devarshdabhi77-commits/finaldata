@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor files
+.idea/
+.vscode/
+shelf/
+workspace.xml
+httpRequests/
+dataSources/
+dataSources.local.xml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large or generated output files
+*.log
+*.pkl
+*.pickle
+output/
